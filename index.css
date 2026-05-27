@@ -1,0 +1,87 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "DM Sans", system-ui, sans-serif;
+
+  --color-navy-deep: #0a1628;
+  --color-navy-brand: #1b2f6e;
+  --color-gold: #c9a84c;
+  --color-light-beige: #f2ede3;
+  --color-text-muted: rgba(15, 30, 60, 0.55);
+  --color-gold-dim: rgba(201, 168, 76, 0.25);
+  --color-gold-active: rgba(201, 168, 76, 0.70);
+  --color-overlay-dark: rgba(10, 16, 28, 0.48);
+}
+
+/* Custom transitions and scroll behaviors */
+html {
+  scroll-behavior: smooth;
+  background-color: #f2ede3;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: #0a1628;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Artistic Flair Signature corner lines */
+.corner-line {
+  position: absolute;
+  width: 15px;
+  height: 1px;
+  background: rgba(201, 168, 76, 0.3);
+  transition: all 0.4s ease;
+}
+.corner-line-v {
+  position: absolute;
+  width: 1px;
+  height: 15px;
+  background: rgba(201, 168, 76, 0.3);
+  transition: all 0.4s ease;
+}
+
+/* Card hover state highlights the corners */
+.group:hover .corner-line {
+  background: rgba(201, 168, 76, 0.8);
+  width: 25px;
+}
+.group:hover .corner-line-v {
+  background: rgba(201, 168, 76, 0.8);
+  height: 25px;
+}
+
+/* Scroll reveal helper classes */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal-fade-up {
+  animation: fadeInUp 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Fine-tune layout transitions */
+.transition-all {
+  transition-property: all;
+  transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+  transition-duration: 400ms;
+}
+
+/* Hide scrollbar on image slider or content */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;  /* IE and Edge */
+  scrollbar-width: none;  /* Firefox */
+}
+
