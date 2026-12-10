@@ -6,7 +6,7 @@ Follow this for any content made for Titan Capital: reels, videos, decks, social
 - `brand/titan-capital-logo-original.png`: the official logo as supplied (navy, transparent background).
 - `brand/titan-capital-logo-navy.png`: navy logo, trimmed, transparent. Use it on light backgrounds (beige #f2ede3, white).
 - `brand/titan-capital-logo-white.png`: white logo, trimmed, transparent. Use it on navy or dark backgrounds, such as video end cards.
-- Close every video or reel on an end card that shows the logo.
+- Close every video or reel on an end card that shows the logo, with no decorative line above it, a gold "Pitch us" button and the website titancapital.vc.
 
 ## Colours
 - Logo navy: #00236a
